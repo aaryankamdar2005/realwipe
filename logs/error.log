@@ -1,0 +1,27 @@
+🔒 [2025-09-09 23:46:44] error: Windows drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:46:44] error: Drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:46:44] error: Drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:49:22] error: Drive detection failed: this.getDriveIcon is not a function
+TypeError: this.getDriveIcon is not a function
+    at C:\Users\DELL\Desktop\realwipe\routes\drives.js:50:32
+    at Array.map (<anonymous>)
+    at C:\Users\DELL\Desktop\realwipe\routes\drives.js:47:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

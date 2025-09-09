@@ -1,0 +1,77 @@
+🔒 [2025-09-09 23:46:27] info: =========================================
+🔒 [2025-09-09 23:46:27] info:   SecureWipe Production System
+🔒 [2025-09-09 23:46:27] info:   Smart India Hackathon 2025
+🔒 [2025-09-09 23:46:27] info:   Team: CodeCrafters
+🔒 [2025-09-09 23:46:27] info:   Problem: SIH25070 - Secure Data Wiping
+🔒 [2025-09-09 23:46:27] info: =========================================
+🔒 [2025-09-09 23:46:27] info: 🚀 Server running on port 3000
+🔒 [2025-09-09 23:46:27] info: 📊 API: http://localhost:3000/api
+🔒 [2025-09-09 23:46:27] info: 🔍 Health: http://localhost:3000/health
+🔒 [2025-09-09 23:46:27] info: ⚠️  PRODUCTION MODE: Real hardware operations enabled
+🔒 [2025-09-09 23:46:44] info: 🔍 Hardware drive detection: filter=all
+🔒 [2025-09-09 23:46:44] info: 🔍 Production drive detection starting...
+🔒 [2025-09-09 23:46:44] error: Windows drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:46:44] error: Drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:46:44] error: Drive detection failed: Unexpected end of JSON input
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DriveDetection.detectWindowsDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:93:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async DriveDetection.detectAllRealDrives (C:\Users\DELL\Desktop\realwipe\services\driveDetection.js:22:26)
+    at async C:\Users\DELL\Desktop\realwipe\routes\drives.js:14:22
+🔒 [2025-09-09 23:49:15] info: =========================================
+🔒 [2025-09-09 23:49:15] info:   SecureWipe Production System
+🔒 [2025-09-09 23:49:15] info:   Smart India Hackathon 2025
+🔒 [2025-09-09 23:49:15] info:   Team: CodeCrafters
+🔒 [2025-09-09 23:49:15] info:   Problem: SIH25070 - Secure Data Wiping
+🔒 [2025-09-09 23:49:15] info: =========================================
+🔒 [2025-09-09 23:49:15] info: 🚀 Server running on port 3000
+🔒 [2025-09-09 23:49:15] info: 📊 API: http://localhost:3000/api
+🔒 [2025-09-09 23:49:15] info: 🔍 Health: http://localhost:3000/health
+🔒 [2025-09-09 23:49:15] info: ⚠️  PRODUCTION MODE: Real hardware operations enabled
+🔒 [2025-09-09 23:49:18] info: 🔍 Hardware drive detection: filter=all
+🔒 [2025-09-09 23:49:18] info: 🔍 Production drive detection starting...
+🔒 [2025-09-09 23:49:18] info: 🔍 Attempting Windows PowerShell drive detection...
+🔒 [2025-09-09 23:49:22] info: 📄 PowerShell output length: 311 characters
+🔒 [2025-09-09 23:49:22] info: ✅ Successfully parsed 2 Windows drives
+🔒 [2025-09-09 23:49:22] info: 📀 Found: ADATA SX6000PNP (238.47 GB) - Type: UNKNOWN, USB: false
+🔒 [2025-09-09 23:49:22] info: 📀 Found: hp v112b (7.61 GB) - Type: USB_DRIVE, USB: true
+🔒 [2025-09-09 23:49:22] info: ✅ Detected 2 drives total
+🔒 [2025-09-09 23:49:22] info: 🛡️ Safe drives: 1
+🔒 [2025-09-09 23:49:22] error: Drive detection failed: this.getDriveIcon is not a function
+TypeError: this.getDriveIcon is not a function
+    at C:\Users\DELL\Desktop\realwipe\routes\drives.js:50:32
+    at Array.map (<anonymous>)
+    at C:\Users\DELL\Desktop\realwipe\routes\drives.js:47:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+🔒 [2025-09-09 23:51:40] info: =========================================
+🔒 [2025-09-09 23:51:40] info:   SecureWipe Production System
+🔒 [2025-09-09 23:51:40] info:   Smart India Hackathon 2025
+🔒 [2025-09-09 23:51:40] info:   Team: CodeCrafters
+🔒 [2025-09-09 23:51:40] info:   Problem: SIH25070 - Secure Data Wiping
+🔒 [2025-09-09 23:51:40] info: =========================================
+🔒 [2025-09-09 23:51:40] info: 🚀 Server running on port 3000
+🔒 [2025-09-09 23:51:40] info: 📊 API: http://localhost:3000/api
+🔒 [2025-09-09 23:51:40] info: 🔍 Health: http://localhost:3000/health
+🔒 [2025-09-09 23:51:40] info: ⚠️  PRODUCTION MODE: Real hardware operations enabled
+🔒 [2025-09-09 23:51:44] info: 🔍 Hardware drive detection: filter=all
+🔒 [2025-09-09 23:51:45] info: 🔍 Production drive detection starting...
+🔒 [2025-09-09 23:51:45] info: 🔍 Attempting Windows PowerShell drive detection...
+🔒 [2025-09-09 23:51:46] info: 📄 PowerShell output length: 311 characters
+🔒 [2025-09-09 23:51:46] info: ✅ Successfully parsed 2 Windows drives
+🔒 [2025-09-09 23:51:46] info: 📀 Found: ADATA SX6000PNP (238.47 GB) - Type: UNKNOWN, USB: false
+🔒 [2025-09-09 23:51:46] info: 📀 Found: hp v112b (7.61 GB) - Type: USB_DRIVE, USB: true
+🔒 [2025-09-09 23:51:46] info: ✅ Detected 2 drives total
+🔒 [2025-09-09 23:51:46] info: 🛡️ Safe drives: 1
